@@ -1,0 +1,18 @@
+# Context
+## Web Stack: MERN 
+- MongoDB (database) 
+- Express (backend framework support for APIs) 
+- React (Frontend) 
+- Nodejs (server framework)
+
+https://www.mongodb.com/mern-stack
+
+## Goals
+- better display for personalized Reddit information
+- learn a full stack
+- learn web dev design and testing (?)
+
+## Setting up dev environment
+- https://reactjs.org/docs/getting-started.html
+- https://reactjs.org/docs/create-a-new-react-app.html#create-react-app
+- install nvm and update node that way (much easier, just run `nvm install 14; nvm use 14`)
