@@ -1,4 +1,5 @@
-# Context
+# Brainstorming
+## APPROACH #1
 ## Web Stack: MERN 
 - MongoDB (database) 
 - Express (backend framework support for APIs) 
@@ -18,3 +19,7 @@ https://www.mongodb.com/mern-stack
 - https://www.mongodb.com/languages/mern-stack-tutorial
 - install nvm and update node that way (much easier, just run `nvm install 14; nvm use 14`)
 
+## APPROACH #2
+## Mobile Stack
+- React Native (Frontend)
+- Realm MongoDB (Backend)
